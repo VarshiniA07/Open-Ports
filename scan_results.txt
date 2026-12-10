@@ -1,10 +1,14 @@
-# Nmap 7.993 scan initiated Thu Dec 10 16:25:18 2026 as: nmap -sT -F -oN C:\\Users\\Aravind\\Desktop\\scan_results.txt 192.168.0.201
-Nmap scan report for 192.168.0.201
+# Nmap 7.99 scan initiated Thu Dec 10 16:25:18 2026
+# Command: nmap -sT -F -oN scan_results.txt [REDACTED]
+
+Nmap scan report for [LOCAL IP REDACTED]
+
 Host is up (0.0013s latency).
 Not shown: 97 closed tcp ports (conn-refused)
-PORT    STATE SERVICE
-135/tcp open  msrpc
-139/tcp open  netbios-ssn
-445/tcp open  microsoft-ds
 
-# Nmap done at Thu Dec 10 16:25:18 2026 -- 1 IP address (1 host up) scanned in 0.77 seconds
+PORT    STATE  SERVICE
+135/tcp open   msrpc
+139/tcp open   netbios-ssn
+445/tcp open   microsoft-ds
+
+# Nmap done -- 1 host scanned
